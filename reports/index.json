@@ -8,7 +8,7 @@
       "feedback": null,
       "frames_processed": 77,
       "id": "demo",
-      "processed_at": "2026-11-23T17:39:18Z",
+      "processed_at": "2026-11-30T18:42:09Z",
       "rendered_count": 0,
       "report": "reports/demo/coaching/report.json",
       "segment_count": 3,
@@ -275,5 +275,5 @@
       "summary": "reports/view-usp-drivesdk/coaching/summary.txt"
     }
   ],
-  "updated_at": "2026-11-23T17:39:18Z"
+  "updated_at": "2026-11-30T18:42:09Z"
 }
